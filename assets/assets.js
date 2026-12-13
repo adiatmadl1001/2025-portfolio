@@ -88,6 +88,10 @@ export const profile = {
     location: 'Bekasi, Indonesia',
     email: 'adiatmalaksana30@gmail.com',
     linkedin: 'https://www.linkedin.com/in/adiatmadl/',
+    phone: '+62 821 9370 4228',
+    // wa.me needs the number in international format, digits only
+    whatsapp: '6282193704228',
+    whatsappMessage: 'Hai, saya tertarik dengan CV Anda. Bisakah kita berdiskusi?',
     summary: 'IT Application Development professional with 2+ years of hands-on experience developing and maintaining internal business applications, ERP systems, and system integrations within a heavy manufacturing enterprise environment. Skilled in software development, database administration, and IoT digitalization initiatives, with a track record of delivering 5+ production systems integrated with SAP ERP across vendor management, logistics, and real-time monitoring workflows.',
 }
 

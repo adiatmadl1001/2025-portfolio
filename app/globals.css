@@ -1,11 +1,15 @@
 @import "tailwindcss";
 
-@theme{
-  --font-outfit: "Outfit", sans-serif;
-  --font-ovo: "Ovo", sans-serif;
+/* Dark mode follows the .dark class on <html>, toggled from the navbar */
+@custom-variant dark (&:where(.dark, .dark *));
 
+@theme inline {
+  --font-outfit: var(--font-outfit-src), sans-serif;
+  --font-ovo: var(--font-ovo-src), serif;
+}
+
+@theme {
   --color-lightHover: oklch(97.65% 0.0168 316.94);
   --color-darkHover: oklch(23.11% 0.1212 303.2);
   --color-darkTheme: oklch(13.95% 0.0715 307.42);
-
 }

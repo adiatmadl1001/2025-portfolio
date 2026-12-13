@@ -82,42 +82,76 @@ export const assets = {
     right_arrow_bold_dark
 };
 
-export const workData = [
+export const profile = {
+    name: 'Adiatma Dewa Laksana',
+    role: 'IT Application Developer',
+    location: 'Bekasi, Indonesia',
+    email: 'adiatmalaksana30@gmail.com',
+    linkedin: 'https://www.linkedin.com/in/adiatmadl/',
+    summary: 'IT Application Development professional with 2+ years of hands-on experience developing and maintaining internal business applications, ERP systems, and system integrations within a heavy manufacturing enterprise environment. Skilled in software development, database administration, and IoT digitalization initiatives, with a track record of delivering 5+ production systems integrated with SAP ERP across vendor management, logistics, and real-time monitoring workflows.',
+}
+
+export const experienceData = [
     {
-        title: 'Frontend project',
-        description: 'Web Design',
-        bgImage: '/work-1.png',
+        company: 'PT Mekar Armada Jaya (New Armada Group)',
+        role: 'IT Digitalization & System Improvement Specialist',
+        location: 'Bekasi, Indonesia',
+        period: 'March 2024 – Present',
+        points: [
+            'Developed and maintained a Supplier/Vendor Invoice Submission Portal (MSPIN) integrated with SAP, with custom ABAP Z Function Modules exposing SAP MM data — automating purchasing workflows for 200+ active suppliers and cutting invoice submission cycle time by an estimated 40%.',
+            'Built ABAP interface programs for the SAP MM module and new modules for an Export Delivery Guarantee web application, eliminating 100% of paper-based documentation across 3+ logistics workflows.',
+            'Designed and optimized MySQL database structures for an Accuracy Dashboard tracking production quality across 12+ production lines from 7 customers.',
+            'Developed RESTful APIs for shared services and PLC monitoring of welding robots, reducing equipment downtime detection time by an estimated 30%.',
+            'Tested, troubleshot and maintained 5+ production applications, supported deployments and releases, and managed user access for production floor monitoring tools.',
+        ],
+    },
+]
+
+export const projectData = [
+    {
+        title: 'Supplier Invoice Portal – MSPIN',
+        stack: ['Laravel', 'PHP', 'MySQL', 'REST API', 'SAP ERP', 'ABAP'],
+        description: 'Vendor-facing invoice submission portal backed by custom ABAP Z Function Modules on SAP MM tables (MARA, MAKT), supporting purchasing workflows for 200+ suppliers.',
     },
     {
-        title: 'Geo based app',
-        description: 'Mobile App',
-        bgImage: '/work-2.png',
+        title: 'AI Camera Inspection System',
+        stack: ['Keyence Vision', 'Python', 'REST API', 'Web Integration'],
+        description: 'Automated defect detection for manufacturing production with a web monitoring dashboard, reducing human error by an estimated 35% across 1,000+ daily inspections.',
     },
     {
-        title: 'Photography site',
-        description: 'Web Design',
-        bgImage: '/work-3.png',
+        title: 'Andon TPM – Real-Time Equipment Monitor',
+        stack: ['Laravel', 'CodeIgniter', 'JavaScript', 'MySQL'],
+        description: 'Real-time monitoring application connected to PLC hardware on 12 production machines, with live sensor data processing and alert visualization.',
     },
     {
-        title: 'UI/UX designing',
-        description: 'UI/UX Design',
-        bgImage: '/work-4.png',
+        title: 'OCR Meter Automation',
+        stack: ['Python', 'OpenCV', 'Pytesseract', 'ESP32-CAM', 'Arduino'],
+        description: 'End-to-end IoT pipeline that captures electricity meter images and reads them with OCR, eliminating manual data entry. Also my final project at PENS.',
+    },
+]
+
+export const achievementData = [
+    {
+        title: '1st Place — Quality Control Circle (QCC), Astra Supplier Club',
+        detail: 'Kelapa Gading, 2025 · Represented PT Mekar Armada Jaya among Astra Daihatsu Motor suppliers across Indonesia, applying PDCA and the QC Story framework.',
     },
 ]
 
 export const serviceData = [
-    { icon: assets.web_icon, title: 'Web design', description: 'Web development is the process of building, programming...', link: '' },
-    { icon: assets.mobile_icon, title: 'Mobile app', description: 'Mobile app development involves creating software for mobile devices...', link: '' },
-    { icon: assets.ui_icon, title: 'UI/UX design', description: 'UI/UX design focuses on creating a seamless user experience...', link: '' },
-    { icon: assets.graphics_icon, title: 'Graphics design', description: 'Creative design solutions to enhance visual communication...', link: '' },
+    { icon: assets.web_icon, title: 'Business applications', description: 'Internal web applications built with Laravel, CodeIgniter, React and Next.js — from design to deployment and maintenance.' },
+    { icon: assets.code_icon, iconDark: assets.code_icon_dark, title: 'SAP ERP integration', description: 'ABAP Z Function Modules and interface programs that connect web apps with SAP MM data.' },
+    { icon: assets.project_icon, iconDark: assets.project_icon_dark, title: 'APIs & databases', description: 'RESTful APIs, JSON integrations and MySQL database design, migrations, stored procedures and tuning.' },
+    { icon: assets.mobile_icon, title: 'IoT & digitalization', description: 'PLC monitoring, ESP32-CAM/Arduino and computer vision solutions for the production floor.' },
 ]
 
 export const infoList = [
-    { icon: assets.code_icon, iconDark: assets.code_icon_dark, title: 'Languages', description: 'HTML, CSS, JavaScript React Js, Next Js' },
-    { icon: assets.edu_icon, iconDark: assets.edu_icon_dark, title: 'Education', description: 'B.Tech in Computer Science' },
-    { icon: assets.project_icon, iconDark: assets.project_icon_dark, title: 'Projects', description: 'Built more than 5 projects' }
+    { icon: assets.code_icon, iconDark: assets.code_icon_dark, title: 'Languages', description: 'PHP, JavaScript, Python, HTML5, CSS3' },
+    { icon: assets.edu_icon, iconDark: assets.edu_icon_dark, title: 'Education', description: 'Informatics Engineering, PENS (2023) · GPA 3.51' },
+    { icon: assets.project_icon, iconDark: assets.project_icon_dark, title: 'Projects', description: '5+ production systems integrated with SAP ERP' }
 ];
 
-export const toolsData = [
-    assets.vscode, assets.firebase, assets.mongodb, assets.figma, assets.git
+export const skillGroups = [
+    { title: 'Frameworks', items: ['Laravel', 'CodeIgniter', 'ReactJS', 'Next.js', 'Bootstrap'] },
+    { title: 'Databases', items: ['MySQL', 'SQL', 'Stored procedures', 'Migrations'] },
+    { title: 'Tools & integration', items: ['RESTful API', 'JSON', 'SAP ERP', 'Git', 'OpenCV', 'Pytesseract', 'Keyence Vision', 'ESP32-CAM', 'Arduino', 'Draw.io'] },
 ];
